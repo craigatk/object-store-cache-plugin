@@ -1,6 +1,6 @@
 services:
   objectstorage:
-    image: rustfs/rustfs:1.0.7
+    image: rustfs/rustfs:1.1.0
     ports:
       - "9000:9000"
     volumes:
